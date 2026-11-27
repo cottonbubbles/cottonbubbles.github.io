@@ -3,7 +3,8 @@ const projects = [
   {
     id: "mitte", number: "01", title: "Mitte", type: "E-commerce", year: "2024",
     description: "Web de catálogo y ventas para Panadería y pastelería Mitte: una experiencia de compra serena y estética, con un diseño que refleja la identidad de la marca.",
-    tags: ["Web design", "UI design", "CSS animations"], color: "#f3a9c4", accent: "#bddd8b", visual: "app"
+    tags: ["Web design", "UI design", "CSS animations"], color: "#f3a9c4", accent: "#bddd8b", visual: "image",
+    image: "https://images.unsplash.com/photo-1764974457689-5dd20ffaafba?auto=format&fit=crop&w=1400&q=85", alt: "Arquitectura circular rosa sobre un cielo claro"
   },
   {
     id: "vynta", number: "02", title: "Vynta", type: "Punto de venta y gestión de inventario", year: "2026",
