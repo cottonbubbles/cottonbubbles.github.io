@@ -6,7 +6,7 @@ const projects = [
     tags: ["Web design", "UI design", "CSS animations"], color: "#f3a9c4", accent: "#bddd8b", visual: "app"
   },
   {
-    id: "verkasse", number: "02", title: "Verkasse", type: "Punto de venta y gestión de inventario", year: "2026",
+    id: "vynta", number: "02", title: "Vynta", type: "Punto de venta y gestión de inventario", year: "2026",
     description: "Con base de datos local, evita la dependencia de internet y permite la gestión de productos, ventas y clientes de manera eficiente.",
     tags: ["Product design", "Python", "Design system", "Pyside6"], color: "#b8d890", accent: "#efabc5", visual: "image",
     image: "https://images.unsplash.com/photo-1765917921209-b89b1f7bc181?auto=format&fit=crop&w=1400&q=85", alt: "Teclado y objetos creativos en tonos pastel"
