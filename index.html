@@ -1,1 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fbf8f1" />
+    <meta name="description" content="Portafolio de Fernanda Wangnet, diseñadora UI/UX y desarrolladora." />
+    <title>Fernanda Wangnet — Diseño & desarrollo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <nav class="nav-shell" aria-label="Navegación principal">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">F<span>·</span>W</a>
+        <div class="nav-links">
+          <a href="#trabajo">Trabajo</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+        </div>
+        <a class="availability" href="#contacto"><span></span>Disponible</a>
+      </nav>
 
+      <section class="hero" id="inicio">
+        <div class="hero-kicker">Diseñadora UI/UX &amp; Developer</div>
+        <div class="hero-grid">
+          <h1>Diseño de experiencias<br /><em>que conectan.</em></h1>
+          <div class="hero-note">
+            <svg class="flower-mark" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="16" rx="9" ry="14"/><ellipse cx="32" cy="48" rx="9" ry="14"/><ellipse cx="16" cy="32" rx="14" ry="9"/><ellipse cx="48" cy="32" rx="14" ry="9"/><circle cx="32" cy="32" r="7"/></svg>
+            <p>Hola, soy <strong>Fernanda Wangnet</strong>. Convierto ideas en experiencias digitales claras, resolutivas y estéticas.</p>
+            <a href="#trabajo">Ver proyectos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+          </div>
+        </div>
+        <div class="hero-ribbon" aria-hidden="true"><span>ESTRATEGIA</span><i>✦</i><span>INVESTIGACIÓN</span><i>✦</i><span>DISEÑO</span><i>✦</i><span>CÓDIGO</span><i>✦</i><span>INNOVACIÓN</span><i>✦</i></div>
+      </section>
+
+      <section class="work-section" id="trabajo">
+        <div class="section-heading" data-reveal>
+          <div><span class="eyebrow">Selección de trabajos</span><h2>Proyectos con <em>propósito.</em></h2></div>
+          <p>Del primer boceto al último detalle: una selección de productos que resuelven, conectan y perduran.</p>
+        </div>
+        <div class="folder-shell" data-reveal>
+          <div class="folder-tabs" role="tablist" aria-label="Proyectos" id="project-tabs"></div>
+          <article class="project-panel" id="project-panel" role="tabpanel" aria-live="polite"></article>
+        </div>
+        <p class="folder-hint" data-reveal>Selecciona una pestaña para explorar cada proyecto</p>
+      </section>
+
+      <section class="about-section" id="sobre-mi">
+        <div class="about-statement" data-reveal><span class="eyebrow">Mi enfoque</span><h2>Curiosa por naturaleza,<br /><em>práctica por elección.</em></h2></div>
+        <div class="about-copy" data-reveal>
+          <p>Siempre hay algo nuevo por descubrir, analizar y mejorar. Me gusta acompañar cada proyecto desde su concepto, explorando posibilidades y encontrando soluciones que conecten lo que las personas necesitan con lo que la tecnología puede ofrecer.</p>
+          <div class="skills"><div><span>01</span><strong>Investigación &amp; estrategia</strong></div><div><span>02</span><strong>UI/UX &amp; sistemas de diseño</strong></div><div><span>03</span><strong>Desarrollo &amp; frontend</strong></div></div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacto">
+        <svg class="flower-mark" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="16" rx="9" ry="14"/><ellipse cx="32" cy="48" rx="9" ry="14"/><ellipse cx="16" cy="32" rx="14" ry="9"/><ellipse cx="48" cy="32" rx="14" ry="9"/><circle cx="32" cy="32" r="7"/></svg>
+        <span class="eyebrow" data-reveal>¿Creamos algo juntas?</span>
+        <h2 data-reveal>Tu idea puede ser<br /><em>mi próximo proyecto.</em></h2>
+        <a href="mailto:fwangnet24@gmail.com" class="contact-button" data-reveal>fwangnet24@gmail.com <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+      </section>
+      <footer data-reveal><span>© 2026 Fernanda Wangnet</span><div><a href="#">LinkedIn</a><a href="#">Dribbble</a><a href="#">GitHub</a></div><span>Talca, Chile</span></footer>
+    </main>
+  </body>
+</html>
